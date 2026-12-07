@@ -27,7 +27,7 @@
   <div class="code" id="code">Chargement…</div>
 </div>
 <script>
-  const URL_SCRIPT = 'https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQxzfw_iE_WtXZ20PrBgkBJMsHR2IykPPo6sCB7ahrKwzHPNoS8GjoQyce-MyACnNr6qoFDvSfrcfA8wTSTPK01yYNJqlvXq57rDEUO7Vbmy_Rgv6G-3eHmyh89W_2UmuIL5Fwk8aQT_kU7B0sR0RM-Eb3OtMocfJ5oYy4MgXENh26ny013d-tHvF6pLs96UXcOh9kPQPVmxqgtl-R08VNYPsjwvLDXmFT_rXUIDURoFfWaN7UyEimOdOqpJbhhpMgYRswrxkgK-I8MDWxOjstGAFylfA&lib=MpbiQX4sXqS1qL0-61mLNYwzQatikgTpy';
+  const URL_SCRIPT = 'https://script.google.com/macros/s/AKfycbxgHmZt9EwxrglAGZO7-7T3WvYIGi_5wNEnt3IV98-tRheFjJA1t4WAfj4MMZb0VcEWiw/exec';
   const el = document.getElementById('code');
   fetch(URL_SCRIPT + '?t=' + Date.now())
     .then(r => r.json())
